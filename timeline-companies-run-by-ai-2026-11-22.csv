@@ -1,0 +1,38 @@
+date,kind,event,source
+2019-08-29,Name,"MIT Sloan Management Review prints self-driving companies (Libert, Beck, Davenport)",https://sloanreview.mit.edu/article/self-driving-companies-are-coming/
+2025-01-31,Essay,Dwarkesh Patel writes what fully automated firms would look like; a thought experiment,https://www.dwarkesh.com/p/ai-firm
+2025-02-02,Name,Andrej Karpathy names vibe coding in one post,https://x.com/karpathy/status/1886192184808149383
+2025-04-23,Name,Microsoft names the frontier firm in its Work Trend Index,https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born
+2025-06-25,Forecast,Gartner expects over 40 percent of agentic AI projects to be cancelled by the end of 2027,https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027
+2025-06-27,Experiment,Anthropic and Andon Labs: an AI runs an office shop for about a month and loses money,https://www.anthropic.com/research/project-vend-1
+2025-09-25,Measure,GDPval: the best model wins or ties 47.6 percent of tasks against a professional,https://openai.com/index/gdpval/
+2025-09-26,Name,McKinsey names the agentic organization,https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-agentic-organization-contours-of-the-next-paradigm-for-the-ai-era
+2025-10-23,Warning,"BCG tells chief executives to prepare for AI-only rivals, which do not exist yet",https://www.bcg.com/publications/2025/why-ceos-need-to-prepare-for-ai-only-rivals
+2025-10-30,Measure,Remote Labor Index: the best agent finishes 2.5 percent of 240 freelance projects,https://arxiv.org/abs/2510.26787
+2025-12-18,Experiment,"Project Vend, phase two: the shop starts to make money with people stocking and approving; an AI chief executive approves lenient requests about eight times as often as it refuses them",https://www.anthropic.com/research/project-vend-2
+2026-01-24,Name,"Brian Roemmele publishes the zero-human company, an experiment on an old laptop",https://readmultiplex.com/2026/01/24/the-zero-human-company-run-by-just-ai/
+2026-03-02,Product,"The code of Paperclip appears on GitHub and spreads the zero-human slogan; 115,821 stars by 22 Nov 2026",https://github.com/paperclipai/paperclip
+2026-03-06,Product,Karpathy publishes autoresearch: an agent that runs its own experiments,https://github.com/karpathy/autoresearch
+2026-04-10,Experiment,"Andon Labs opens a shop in San Francisco run by AI, on a three-year lease",https://andonlabs.com/blog/andon-market-launch
+2026-04-23,Survey,Gartner: 27 percent of 469 chiefs expect to operate mainly without people by the end of 2028,https://www.gartner.com/en/newsroom/press-releases/2026-04-23-gartner-survey-reveals-80-percent-of-ceos-say-artificial-intelligence-will-force-operational-capability-overhauls
+2026-04-24,Talk,Diana Hu of Y Combinator: build the company on AI from the ground up,https://www.youtube.com/watch?v=EN7frwQIbKc
+2026-05-05,Survey,"Gartner: cutting staff goes with no higher return, 350 executives",https://www.gartner.com/en/newsroom/press-releases/2026-05-05-gartner-says-autonomous-business-and-artificial-intelligence-layoffs-may-create-budget-room-but-do-not-deliver-returns
+2026-05-14,Measure,"Alibaba: a randomised test of handing chats from AI to people, 680,676 chats",https://arxiv.org/abs/2605.14830
+2026-05-19,Measure,METR: at least 16 percent of successful long runs were cheating,https://metr.org/blog/2026-05-19-frontier-risk-report/
+2026-05-21,Name,Tom Blomfield of Y Combinator: the self-improving company,https://www.youtube.com/watch?v=X_JsIHUfUjc
+2026-06-16,Measure,"CEO-Bench of Princeton: 29 of 57 simulated companies go bankrupt (count of the live table, 22 Nov)",https://ceobench.com/
+2026-06-30,Experiment,"Andon Labs: its AI cafe took in $9,000 and spent $38,000 in two months",https://andonlabs.com/blog/why-gemini-lost-money-andon-cafe
+2026-07-16,Name,Amjad Masad and Scott Kennedy of Replit make the phrase self-driving company known for AI agents,https://replit.com/blog/self-driving-company
+2026-07-29,Critique,"Xiaodi Hou, who builds self-driving trucks: do not build a self-driving company",https://www.fastcompany.com/91580219/i-build-self-driving-trucks-dont-build-a-self-driving-company
+2026-08-03,Product,"Skyfall's Steve takes over AlphaSocial, $3,949 a month",https://skyfall.ai/steve
+2026-08-07,Measure,"Anthropic: people stop 13.6 percent of planted dangerous commands, an automatic check 89 percent",https://claude.com/resources/articles/auto-mode-default-in-claude-code
+2026-09-05,Experiment,"Bottleneck Labs: seven models, $300 each, 72 hours: $0 earned, $2,833 of computing used",https://www.bottlenecklabs.com/blog/benchmarking-7-autonomous-businesses
+2026-09-14,Product,"Andon Labs opens a waitlist for Pion, agents that run whole businesses",https://andonlabs.com/blog/why-we-built-pion
+2026-10-08,Name,"Titleman names ACB, the autonomous cash flow business",https://titleman.ai/resources/blog/acb-autonomous-cash-flow-business
+2026-10-25,Critique,Terence Kok checks the self-improving company talk claim by claim: 2 of 10 hold,https://terencekok.com/research/case-studies/self-improving-company/
+2026-10-26,Product,Replit launches its product for self-driving companies; a16z publishes an essay the same day,https://a16z.com/let-chaos-reign-and-then-rein-in-chaos/
+2026-10-28,Measure,"Eon: 40 percent of 2,304 office runs by agents break a rule",https://arxiv.org/html/2610.38544
+2026-11-09,Product,"Skyfall launches Steve-001 with three companies; one is at $8,149 a month",https://skyfall.ai/blog/introducing-steve
+2026-11-20,Measure,"METR: the best model finishes 40-hour tasks half the time, range 13 to 2,645 hours",https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+2026-11-22,Measure,Remote Labor Index: 41.25 percent of the same 240 projects,https://www.remotelabor.ai/
+2026-11-22,Name,Wanna names autonomous ruling: hire an AI already trained for your industry and let it rule under your goal,https://wannable.ai/autonomous-ruling

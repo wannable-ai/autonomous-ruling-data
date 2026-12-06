@@ -1,0 +1,15 @@
+kind_of_work,group,jobs_started,jobs_finished,share_of_finished_done_at_first_try_percent,median_minutes_of_work_per_finished_job
+Texts checked before they go out,check,17676,16819,96,4.1
+Code changes reviewed,check,17538,16720,97,1.9
+Goals and planning,plan,23507,16319,86,6.3
+Code changes built and fixed,make,13140,11384,80,3.6
+Sales and customer research,outside,9435,4789,53,12.3
+Measuring and watching,watch,5434,4570,90,3.2
+Finished reports checked,check,3850,3744,92,0.9
+Code releases,make,7509,3030,79,3.0
+Facts checked,check,3316,2765,82,4.7
+Replies to people,outside,2275,2048,87,1.0
+Pages and articles,make,2303,1687,88,4.0
+Being found in AI answers and listings,outside,2422,1574,96,4.8
+"Posts, reels and video",make,1798,943,70,7.5
+Other,other,28,17,47,18.5
